@@ -1,0 +1,72 @@
+
+h1 {
+    text-align: center;
+}
+h2 {
+    text-align: center;
+}
+img {
+    width: 100px;
+    display: block;
+    margin-left: auto;
+  margin-right: auto;
+   
+}
+ #abrirContratacion,
+        #verInteresados {
+          position: fixed;
+          bottom: 20px;
+          z-index: 1000;
+          padding: 12px 18px;
+          border: 0;
+          border-radius: 8px;
+          cursor: pointer;
+        }
+        #abrirContratacion { right: 20px; }
+        #verInteresados { left: 20px; }
+
+        #dialogoContratacion,
+        #dialogoInteresados {
+          width: min(520px, calc(100% - 32px));
+          border: 1px solid #ccc;
+          border-radius: 10px;
+          padding: 20px;
+        }
+        #dialogoContratacion::backdrop,
+        #dialogoInteresados::backdrop { background: rgb(0 0 0 / 55%); }
+        #formContratacion { display: grid; gap: 8px; }
+        #formContratacion input,
+        #formContratacion textarea {
+          width: 100%;
+          box-sizing: border-box;
+          padding: 8px;
+        }
+        #formContratacion .acciones,
+        #dialogoInteresados .acciones {
+          display: flex;
+          justify-content: flex-end;
+          gap: 8px;
+          margin-top: 8px;
+        }
+        #listaInteresados {
+          display: grid;
+          gap: 12px;
+          max-height: 60vh;
+          overflow-y: auto;
+        }
+        .interesado {
+          border: 1px solid #ddd;
+          border-radius: 8px;
+          padding: 12px;
+        }
+        .interesado p { margin: 4px 0; }
+
+        body {
+          color: white;
+          background-image: url("https://media.istockphoto.com/id/2161148581/es/vector/lluvia-de-c%C3%B3digo-digital-azul-vectorial-en-un-estilo-futurista-inspirado-en-la-matriz.jpg?s=612x612&w=0&k=20&c=nQUwF0tGRDk_GQR4E3WRe4tpTkr4V5xks7jLsWnTsro=");
+          background-size: cover;
+          background-repeat: no-repeat;
+          background-position: center;
+          background-attachment: fixed;
+        }
+        

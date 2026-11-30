@@ -1,5 +1,5 @@
 h1 {
-    color: darkblue;
+    color: rgb(201, 41, 13);
 }
 
 img {
@@ -51,3 +51,25 @@ body {
     justify-content: center; 
     align-items: center;     
 }
+.gato img {
+    width: 100px;
+    height: auto;
+}
+ .gato {
+            position: absolute;
+            left: -100px;
+            top: 200px;
+            font-size: 50px;
+            animation: caminar 5s linear infinite;
+            
+        }
+
+        @keyframes caminar {
+            from {
+                right: -5000px;
+            }
+
+            to {
+                right: calc(120% - 1px);
+            }
+        }

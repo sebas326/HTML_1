@@ -2,21 +2,25 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hoja de Vida - Sebastián Hernández</title>
+    <link rel="stylesheet" href="cv.css">
+    <script src="cv.js" defer></script>
 </head>
 
 <body>
 
+    <button id="language" type="button">En</button>
+
     <header>
-        <h1>Curriculum Vitae</h1>
+        <h1>Hoja de vida</h1>
         <h2>Sebastián Hernández Sánchez</h2>
     </header>
 
     <hr>
 
     <section>
-        <h2>Descripción Personal</h2>
+        <h2 >Descripción Personal</h2>
 
         <p>
             Soy Tecnólogo en Instrumentación Electrónica, con conocimientos en
@@ -36,7 +40,7 @@
     <hr>
 
     <section>
-        <h2>Educación</h2>
+        <h2 >Educación</h2>
 
         <ul>
             <li>
@@ -84,7 +88,7 @@
     <hr>
 
     <section>
-        <h2>Skills</h2>
+        <h2>Habilidades</h2>
 
         <ul>
             <li>HTML</li>
@@ -110,9 +114,7 @@
     <section>
         <h2>Mi Foto</h2>
 
-        <img src="foto.png"
-             alt="Foto de Sebastián Hernández"
-             width="250">
+        <img src="foto.png" alt="Foto de Sebastián Hernández">
     </section>
 
     <hr>
@@ -176,9 +178,80 @@
             <strong>Sebastián Hernández Sánchez</strong>
         </p>
         <p>
-            Hoja de vida - 2026
+            Hoja de vida - 2026 <br><br><br><br><br>
+
+
         </p>
     </footer>
 
+    <script>
+        const translations = {
+            "Hoja de vida": "Curriculum Vitae",
+            "Descripción Personal": "Personal Profile",
+            "Soy Tecnólogo en Instrumentación Electrónica, con conocimientos en sistemas electrónicos, mantenimiento básico de equipos, circuitos PCB, soldadura, cableado estructurado y sistemas de seguridad electrónica. Me considero una persona responsable, organizada, comprometida y con facilidad para resolver problemas técnicos.": "I am an Electronics Instrumentation Technologist with knowledge of electronic systems, basic equipment maintenance, PCB circuits, soldering, structured cabling, and electronic security systems. I am responsible, organized, committed, and skilled at solving technical problems.",
+            "Tengo interés en seguir desarrollando mis conocimientos en tecnología, electrónica y programación, buscando adquirir nuevas habilidades que me permitan crecer tanto personal como profesionalmente.": "I am interested in continuing to develop my knowledge of technology, electronics, and programming, while acquiring new skills that will help me grow personally and professionally.",
+            "Educación": "Education",
+            "Tecnólogo en Instrumentación Electrónica": "Electronics Instrumentation Technologist",
+            "Formación tecnológica en sistemas electrónicos, instrumentación y mantenimiento.": "Technical training in electronic systems, instrumentation, and maintenance.",
+            "Formación en programación y desarrollo web": "Programming and Web Development Training",
+            "Actualmente fortaleciendo conocimientos en HTML, CSS, JavaScript y bases de datos.": "Currently expanding my knowledge of HTML, CSS, JavaScript, and databases.",
+            "Experiencias Laborales": "Work Experience",
+            "Conductor de Ambulancia": "Ambulance Driver",
+            "Experiencia en entornos clínicos y operativos, realizando transporte asistencial y apoyando las actividades relacionadas con la atención y traslado de pacientes.": "Experience in clinical and operational settings, providing patient transport and supporting activities related to patient care and transfer.",
+            "Soporte e Instalación de Sistemas Electrónicos": "Electronic Systems Support and Installation",
+            "Experiencia en instalación, configuración y soporte técnico de sistemas electrónicos, cableado estructurado, CCTV, alarmas y redes UTP.": "Experience installing, configuring, and providing technical support for electronic systems, structured cabling, CCTV, alarms, and UTP networks.",
+            "Habilidades": "Skills",
+            "Bases de datos y SQL": "Databases and SQL",
+            "Sistemas electrónicos": "Electronic systems",
+            "Mantenimiento básico de equipos": "Basic equipment maintenance",
+            "Soldadura con estaño": "Soldering",
+            "Soldadura TIG": "TIG welding",
+            "Cableado estructurado": "Structured cabling",
+            "Sistemas CCTV": "CCTV systems",
+            "Sistemas de alarmas": "Alarm systems",
+            "Redes UTP": "UTP networks",
+            "Instalación y configuración de equipos": "Equipment installation and configuration",
+            "Soporte técnico": "Technical support",
+            "Resolución de problemas": "Problem-solving",
+            "Mi Foto": "My Photo",
+            "Hobbies": "Hobbies",
+            "Interés por la tecnología y la electrónica": "Interest in technology and electronics",
+            "Aprender programación": "Learning to program",
+            "Trabajar en proyectos tecnológicos": "Working on technology projects",
+            "Motocicletas": "Motorcycles",
+            "Automovilismo y Fórmula 1": "Motorsports and Formula 1",
+            "Actividades relacionadas con emergencias y ambulancias": "Activities related to emergency services and ambulances",
+            "¿Por qué estoy estudiando esta carrera?": "Why am I studying this program?",
+            "Estoy estudiando esta carrera porque quiero ampliar mis conocimientos en tecnología y programación y complementar mi formación como Tecnólogo en Instrumentación Electrónica. Considero que el desarrollo de software y las nuevas tecnologías tienen una gran importancia en diferentes áreas profesionales.": "I am studying this program because I want to expand my knowledge of technology and programming and complement my training as an Electronics Instrumentation Technologist. I believe software development and new technologies are important in many professional fields.",
+            "Mi objetivo es combinar mis conocimientos de electrónica con la programación para poder desarrollar soluciones tecnológicas, automatizar procesos y resolver problemas de manera más eficiente.": "My goal is to combine my knowledge of electronics and programming to develop technology solutions, automate processes, and solve problems more efficiently.",
+            "Mis expectativas al finalizar la carrera": "My expectations after completing the program",
+            "Al finalizar la carrera espero contar con los conocimientos necesarios para desempeñarme profesionalmente en el área tecnológica, participar en proyectos de desarrollo de software y continuar creciendo en el campo de la programación.": "After completing the program, I hope to have the knowledge needed to work professionally in technology, take part in software development projects, and continue growing in programming.",
+            "También espero poder integrar mis conocimientos de electrónica, instrumentación y programación para desarrollar proyectos propios y aportar soluciones innovadoras en diferentes entornos laborales.": "I also hope to combine my knowledge of electronics, instrumentation, and programming to develop my own projects and contribute innovative solutions in different work environments.",
+            "Hoja de vida - 2026": "Curriculum Vitae - 2026"
+        };
+
+        const languageButton = document.getElementById("language");
+        const reverseTranslations = Object.fromEntries(
+            Object.entries(translations).map(([spanish, english]) => [english, spanish])
+        );
+        let isEnglish = false;
+
+        languageButton.addEventListener("click", () => {
+            const dictionary = isEnglish ? reverseTranslations : translations;
+            const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            while (walker.nextNode()) {
+                const node = walker.currentNode;
+                const text = node.nodeValue.trim().replace(/\s+/g, " ");
+                if (dictionary[text]) {
+                    node.nodeValue = node.nodeValue.replace(node.nodeValue.trim(), dictionary[text]);
+                }
+            }
+            isEnglish = !isEnglish;
+            document.documentElement.lang = isEnglish ? "en" : "es";
+            document.title = isEnglish ? "Curriculum Vitae - Sebastián Hernández" : "Hoja de Vida - Sebastián Hernández";
+            document.querySelector("img").alt = isEnglish ? "Photo of Sebastián Hernández" : "Foto de Sebastián Hernández";
+            languageButton.textContent = isEnglish ? "Es" : "En";
+        });
+    </script>
 </body>
 </html>
