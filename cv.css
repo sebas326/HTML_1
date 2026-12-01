@@ -24,6 +24,15 @@ img {
         }
         #abrirContratacion { right: 20px; }
         #verInteresados { left: 20px; }
+        #abrirContratacion,
+        #verInteresados {
+          transition: transform 0.2s ease, background-color 0.2s ease;
+        }
+        #abrirContratacion:hover,
+        #verInteresados:hover {
+          background-color: red;
+          transform: translateY(-5px);
+        }
 
         #dialogoContratacion,
         #dialogoInteresados {
