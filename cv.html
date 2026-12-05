@@ -8,8 +8,12 @@
     <script src="cv.js" defer></script>
 </head>
 
-<body>
-
+<body style="background: transparent;">
+    <div class="video" style="position: fixed; inset: 0; width: 100%; height: 100%; overflow: hidden; z-index: -1; pointer-events: none;">
+            <video autoplay muted loop playsinline style="display: block; width: 100%; height: 100%; object-fit: cover;">
+          <source src="videofondo.mp4" type="video/mp4">
+          </video>
+    </div>
     <button id="language" type="button">En</button>
 
     <header>
@@ -174,10 +178,10 @@
     <hr>
 
     <footer>
-        <p>
-            <strong>Sebastián Hernández Sánchez</strong>
+        <p id="nombre">
+            <strong >Sebastián Hernández Sánchez</strong>
         </p>
-        <p>
+        <p id="nombre">
             Hoja de vida - 2026 <br><br><br><br><br>
 
 
